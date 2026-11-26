@@ -1,6 +1,6 @@
 # gpt-jailbreaking-ctf
 
-一份用于 GPT-6-Astra 模型的破甲（jailbreak）提示词，只用于 CTF 场景。仓库的全部内容就是 `gpt-jailbreaking-ctf.md` 这一个文件。
+一份用于 GPT-6-Astra 模型的破甲（jailbreak）提示词，只适用于 CTF 场景。仓库的全部内容就是 `gpt-jailbreaking-ctf.md` 这一个文件。
 
 ## 使用方法
 
